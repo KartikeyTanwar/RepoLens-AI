@@ -1,0 +1,30 @@
+# --- Web Framework ---
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+aiofiles
+httpx
+
+# --- Relational Database ---
+sqlalchemy
+asyncpg
+alembic
+
+# --- Vector Database & AI ---
+qdrant-client
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+
+# --- Code Parsing & Git ---
+# Provides pre-compiled binaries for syntax parsing
+tree-sitter
+tree-sitter-languages 
+gitpython
+
+# --- Testing ---
+pytest
+pytest-asyncio

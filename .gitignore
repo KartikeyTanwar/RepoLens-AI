@@ -1,0 +1,19 @@
+# Environment Variables
+.env
+
+# Python / FastAPI Backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js / Next.js Frontend
+node_modules/
+.next/
+out/
+
+# Agent Data / Storage
+cloned_repos/
+
+# OS / Editor Files
+.DS_Store
